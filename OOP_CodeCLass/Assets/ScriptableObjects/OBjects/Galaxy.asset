@@ -15,5 +15,5 @@ MonoBehaviour:
   galaxyname: Milky WAy
   galaxytype: Our Galaxy
   galaxypic: {fileID: 21300000, guid: b7c53ea1296c83e4491611856fba0c3c, type: 3}
-  health: 3
+  health: 1
   nextgalaxy: {fileID: 11400000, guid: f2706c51ffbefa54499c54e43810bde0, type: 2}
